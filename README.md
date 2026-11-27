@@ -4,7 +4,7 @@
 
 I'm an operations leader with 15 years running operations: a £4M+ multi-site business, 50+ people, 395+ projects led. I design and build the systems behind the work: automations, dashboards and AI tools. I decide what each one does, where the checks go and what "done" means, and every build is tested, documented and monitored.
 
-Every build here started as a real problem in my own work, and every one is in daily use.
+Every build here is a problem I fixed for myself, in my own businesses and projects: examples of how I work, not client projects. Every one is in daily use.
 
 [Portfolio page](https://valentinavecchio.com/portfolio/) · [Website](https://valentinavecchio.com) · [LinkedIn](https://www.linkedin.com/in/valentinavecchio)
 
