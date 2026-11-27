@@ -2,7 +2,7 @@
 
 **Replaces:** a data analyst
 
-![The channel board, channel name blurred](images/vv-channel-board.jpg)
+![The channel board, channel name blurred](images/vv-channel-board-v2.jpg)
 *The real board. Channel name blurred.*
 
 ## The problem

@@ -1,10 +1,10 @@
 # Valentina Vecchio · Portfolio
 
-**Something in a business isn't working? I find it and fix it.**
+**I fix how businesses run, and build the systems that keep them fixed.**
 
-I'm an operations leader with 15 years running operations: a £4M+ multi-site business, 50+ people, 395+ projects led. I'm not a coder. I direct AI to write the code, and I decide what it builds, where the checks go and what "done" means.
+I'm an operations leader with 15 years running operations: a £4M+ multi-site business, 50+ people, 395+ projects led. I design and build the systems behind the work: automations, dashboards and AI tools. I decide what each one does, where the checks go and what "done" means, and every build is tested, documented and monitored.
 
-Every build here started as a problem in my own work. Instead of hiring, I built the fix myself.
+Every build here started as a real problem in my own work, and every one is in daily use.
 
 [Portfolio page](https://valentinavecchio.com/portfolio/) · [Website](https://valentinavecchio.com) · [LinkedIn](https://www.linkedin.com/in/valentinavecchio)
 
@@ -33,7 +33,7 @@ This is a showcase, not a code library. Each build shows the problem, what I bui
 - **Start with the work.** Every build began as a manual process I mapped step by step.
 - **Make it check itself.** Health checks and audits are built in from day one.
 - **Rules live in files.** Corrections become written rules a checker enforces.
-- **Keep a human in charge.** I review what AI makes. The judgement stays mine.
+- **Keep a human in charge.** Nothing goes live without a human review. The judgement stays mine.
 
 ---
 

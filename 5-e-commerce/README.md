@@ -28,7 +28,7 @@ flowchart LR
 
 ## Result
 
-Live, taking card payments and shipping worldwide, with no shop platform and no developer.
+Live, taking card payments and shipping worldwide, with no monthly shop platform fees.
 
 ## Your version
 
