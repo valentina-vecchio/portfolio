@@ -2,19 +2,19 @@
 
 **Replaces:** a social media manager
 
-![The content calendar, private details blurred](images/vv-content-calendar.jpg)
-*The real calendar. Channel name and video title blurred.*
+![The content calendar with a preview of every post, account name blurred](images/vv-social-calendar.jpg)
+*The real content calendar. Account name blurred.*
 
 ## The problem
 
-Every long video needs 5 to 7 Shorts plus posts on YouTube, Facebook and Instagram, each on the right day with the right caption and cover. Keeping track by hand meant missed days and last-minute rushing.
+Posting reels and carousels three times a week, plus 5 to 7 Shorts for every long video, each with the right caption and cover. Done by hand, it meant missed days and last-minute rushing.
 
 ## What I built
 
-- Short videos and posts made from each long video, so one piece of work feeds a whole week.
-- One calendar where every video, Short and post has its date.
-- Everything scheduled ahead on all three platforms.
-- Checks before anything goes out: caption, links and the right cover.
+- Reels and carousels made from one idea: script, visuals and caption prepared together.
+- A calendar with a preview of every post: reel on Tuesday, carousel on Thursday, reel on Saturday.
+- Shorts cut from every long video, so one piece of work feeds a whole week.
+- Everything scheduled ahead on YouTube, Facebook and Instagram.
 
 ## How it works
 
@@ -27,7 +27,7 @@ flowchart LR
 
 ## Result
 
-Weeks of content planned and scheduled in one go.
+Weeks of content planned ahead, with a preview of every post before it goes out.
 
 ## Your version
 
