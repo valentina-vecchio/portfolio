@@ -19,7 +19,8 @@ Every build here started as a problem in my own work. Instead of hiring, I built
 | [My own e-commerce, instead of Shopify](5-e-commerce/) | Shopify and a web developer |
 | [A skincare ingredient checker](6-ingredient-checker/) | a web developer |
 | [My own workspace](7-workspace/) | Monday.com, ClickUp, Asana |
-| [This website](8-website/) | an agency |
+| [A health tracker that turns lab results into trends](8-health-tracker/) | hours of reading lab reports |
+| [This website](9-website/) | an agency |
 
 ## About the code
 
