@@ -13,7 +13,7 @@ Every build here is a problem I fixed for myself, in my own businesses and proje
 | Build | Replaces |
 |---|---|
 | [A system that finds my customers](1-lead-finder/) | a lead-generation freelancer |
-| [A faceless, automated YouTube channel](2-youtube-channel/) | a data analyst |
+| [A video content engine](2-video-content-engine/) | a content team and a data analyst |
 | [Research and fact-checking done by AI](3-ai-research-pipeline/) | a research team |
 | [Reels and posts for social media, made and scheduled](4-social-media-content/) | a social media manager |
 | [My own e-commerce, instead of Shopify](5-e-commerce/) | Shopify and a web developer |
@@ -26,7 +26,7 @@ Every build here is a problem I fixed for myself, in my own businesses and proje
 
 This is a showcase, not a code library. Each build shows the problem, what I built, how it works and the result, with real screenshots (private details blurred) and a few short excerpts from the real code. The full systems are kept private.
 
-**Full code walkthrough available on request:** I share my screen and take you through any build on a call. [Book a call](https://valentinavecchio.com) or find me on [LinkedIn](https://www.linkedin.com/in/valentinavecchio).
+**Full code walkthrough available on request:** I share my screen and take you through any build on a call. All my work is remote. [Book a call](https://valentinavecchio.com) or find me on [LinkedIn](https://www.linkedin.com/in/valentinavecchio).
 
 ## How I work
 

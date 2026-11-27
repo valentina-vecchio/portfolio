@@ -1,13 +1,13 @@
-# A faceless, automated YouTube channel
+# A video content engine
 
-**Replaces:** a data analyst
+**Replaces:** a content team and a data analyst
 
 ![The channel board, channel name blurred](images/vv-channel-board-v2.jpg)
 *The real board. Channel name blurred.*
 
 ## The problem
 
-Every video passes through about a dozen stages and goes out on YouTube, Facebook and Instagram. Status lived in my head, and mistakes were only found after going live.
+Every video passes through about a dozen stages, from research and script to publishing on several platforms. Status lived in my head, and mistakes were only found after going live.
 
 ## What I built
 
@@ -33,7 +33,7 @@ One page instead of status checks and memory. Mistakes are caught the morning th
 
 ## Your version
 
-A weekly list of what to fix in your business, without hiring an analyst.
+The videos you’ve always wanted to make, produced and published on schedule, with a weekly report on what works.
 
 ## A short excerpt
 
