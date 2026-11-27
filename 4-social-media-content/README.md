@@ -2,8 +2,8 @@
 
 **Replaces:** a social media manager
 
-![The content calendar with a preview of every post, account name blurred](images/vv-social-calendar.jpg)
-*The real content calendar. Account name blurred.*
+![The content calendar with every post, text blurred](images/vv-social-calendar-v2.jpg)
+*The real content calendar. Account name and post text blurred.*
 
 ## The problem
 

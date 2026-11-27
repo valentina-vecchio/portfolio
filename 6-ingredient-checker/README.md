@@ -1,6 +1,6 @@
 # A skincare ingredient checker
 
-**Replaces:** a web developer
+**Replaces:** a web developer and hours of research
 
 ![The ingredient checker showing a result](images/vv-checker.jpg)
 *The live tool with a real result.*

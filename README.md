@@ -17,7 +17,7 @@ Every build here started as a problem in my own work. Instead of hiring, I built
 | [Research and fact-checking done by AI](3-ai-research-pipeline/) | a research team |
 | [Reels and posts for social media, made and scheduled](4-social-media-content/) | a social media manager |
 | [My own e-commerce, instead of Shopify](5-e-commerce/) | Shopify and a web developer |
-| [A skincare ingredient checker](6-ingredient-checker/) | a web developer |
+| [A skincare ingredient checker](6-ingredient-checker/) | a web developer and hours of research |
 | [My own workspace](7-workspace/) | Monday.com, ClickUp, Asana |
 | [A health tracker that turns lab results into trends](8-health-tracker/) | hours of reading lab reports |
 | [This website](9-website/) | an agency |
